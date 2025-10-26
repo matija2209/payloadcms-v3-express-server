@@ -1,0 +1,27 @@
+{
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development ts-node --transpile-only src/server.ts",
+    "build": "next build",
+    "start": "cross-env NODE_ENV=production node src/server.ts"
+  },
+  "dependencies": {
+    "@next/bundle-analyzer": "^16.0.0",
+    "@payloadcms/db-postgres": "^3.61.1",
+    "@payloadcms/email-nodemailer": "^3.61.1",
+    "@payloadcms/next": "^3.61.1",
+    "@payloadcms/storage-s3": "^3.61.1",
+    "cross-env": "^10.1.0",
+    "express": "^5.1.0",
+    "next": "^16.0.0",
+    "payload": "^3.61.1",
+    "routes": "link:@payloadcms/next/routes",
+    "webpack": "^5.102.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.4",
+    "@types/node": "^24.9.1",
+    "@types/react": "19.2.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
